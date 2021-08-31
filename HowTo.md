@@ -41,7 +41,7 @@ To add a question to the FAQ you only need to copy on of the Col and everything 
 `
 …inside the FAQ.jsx file and add it after the last one. Furthermore, to ensure the collapsing of it you need to edit the status inside the FAQ.jsx file. Add another number to 
 
-`  const [open, setOpen] = useState({<br>
+  const [open, setOpen] = useState({
     1: false,
     2: false,
     3: false,
@@ -52,7 +52,7 @@ To add a question to the FAQ you only need to copy on of the Col and everything 
     8: false,
     9: false,
   });
-`
+
  which handles if the question is unfolded or not. Also, update it to your newly added number inside your Col three times:
 Here two times where you now see the 1
 
