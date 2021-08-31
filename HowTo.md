@@ -42,14 +42,23 @@ To add a question to the FAQ you only need to copy on of the Col and everything 
 …inside the FAQ.jsx file and add it after the last one. Furthermore, to ensure the collapsing of it you need to edit the status inside the FAQ.jsx file. Add another number to 
 
 `  const [open, setOpen] = useState({
+
     1: false,
+
     2: false,
+
     3: false,
+
     4: false,
+
     5: false,
+
     6: false,
+
     7: false,
+
     8: false,
+
     9: false,
   });`
 
@@ -63,7 +72,9 @@ Here two times where you now see the 1
                 })
               }
 `
+
 And here one time
+
 `            <Collapse in={open[1]}>`
 
 Edit the text and keep in mind that there is always a German and an English text.
